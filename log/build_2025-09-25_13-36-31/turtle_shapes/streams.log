@@ -1,0 +1,27 @@
+[0.298s] Invoking command in '/home/amremad2210/turtle_ws/build/turtle_shapes': PYTHONPATH=/home/amremad2210/turtle_ws/build/turtle_shapes/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/amremad2210/turtle_ws/install/turtle_shapes/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/amremad2210/turtle_ws/build/turtle_shapes/build --no-deps symlink_data
+[0.427s] running develop
+[0.495s] running egg_info
+[0.495s] creating turtle_shapes.egg-info
+[0.495s] writing turtle_shapes.egg-info/PKG-INFO
+[0.495s] writing dependency_links to turtle_shapes.egg-info/dependency_links.txt
+[0.495s] writing entry points to turtle_shapes.egg-info/entry_points.txt
+[0.495s] writing requirements to turtle_shapes.egg-info/requires.txt
+[0.495s] writing top-level names to turtle_shapes.egg-info/top_level.txt
+[0.496s] writing manifest file 'turtle_shapes.egg-info/SOURCES.txt'
+[0.496s] reading manifest file 'turtle_shapes.egg-info/SOURCES.txt'
+[0.496s] writing manifest file 'turtle_shapes.egg-info/SOURCES.txt'
+[0.497s] running build_ext
+[0.497s] Creating /home/amremad2210/turtle_ws/install/turtle_shapes/lib/python3.10/site-packages/turtle-shapes.egg-link (link to .)
+[0.498s] Installing shape_node script to /home/amremad2210/turtle_ws/install/turtle_shapes/lib/turtle_shapes
+[0.498s] Installing turtle_commander script to /home/amremad2210/turtle_ws/install/turtle_shapes/lib/turtle_shapes
+[0.498s] 
+[0.498s] Installed /home/amremad2210/turtle_ws/build/turtle_shapes
+[0.498s] running symlink_data
+[0.498s] creating /home/amremad2210/turtle_ws/install/turtle_shapes/share/ament_index
+[0.498s] creating /home/amremad2210/turtle_ws/install/turtle_shapes/share/ament_index/resource_index
+[0.498s] creating /home/amremad2210/turtle_ws/install/turtle_shapes/share/ament_index/resource_index/packages
+[0.498s] symbolically linking /home/amremad2210/turtle_ws/build/turtle_shapes/resource/turtle_shapes -> /home/amremad2210/turtle_ws/install/turtle_shapes/share/ament_index/resource_index/packages
+[0.498s] symbolically linking /home/amremad2210/turtle_ws/build/turtle_shapes/package.xml -> /home/amremad2210/turtle_ws/install/turtle_shapes/share/turtle_shapes
+[0.498s] creating /home/amremad2210/turtle_ws/install/turtle_shapes/share/turtle_shapes/launch
+[0.498s] symbolically linking /home/amremad2210/turtle_ws/build/turtle_shapes/launch/draw_shapes.launch.py -> /home/amremad2210/turtle_ws/install/turtle_shapes/share/turtle_shapes/launch
+[0.512s] Invoked command in '/home/amremad2210/turtle_ws/build/turtle_shapes' returned '0': PYTHONPATH=/home/amremad2210/turtle_ws/build/turtle_shapes/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/amremad2210/turtle_ws/install/turtle_shapes/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/amremad2210/turtle_ws/build/turtle_shapes/build --no-deps symlink_data
